@@ -1,0 +1,5 @@
+/Users/fan/Desktop/column_compare/build/CMakeFiles/data_reader.dir
+/Users/fan/Desktop/column_compare/build/CMakeFiles/data_writer.dir
+/Users/fan/Desktop/column_compare/build/CMakeFiles/column_engine.dir
+/Users/fan/Desktop/column_compare/build/CMakeFiles/edit_cache.dir
+/Users/fan/Desktop/column_compare/build/CMakeFiles/rebuild_cache.dir

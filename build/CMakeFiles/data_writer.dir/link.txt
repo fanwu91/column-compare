@@ -1,0 +1,2 @@
+/usr/bin/ar qc libdata_writer.a CMakeFiles/data_writer.dir/src/data_writer/data_writer.cpp.o
+/usr/bin/ranlib libdata_writer.a
